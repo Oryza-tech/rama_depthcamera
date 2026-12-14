@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <!-- Bracket Unitree L1 -->
+    <joint name="4DLidarBracket" type="fixed">
+        <origin xyz="0.0490442575870631 -0.072762075928845 1.39799999999921"
+                rpy="1.57079632679491 0 -3.14159265358979"/>
+        <parent link="base_link"/>
+        <child link="L1bracket_link"/>
+    </joint>
+
+    <link name="L1bracket_link">
+        <inertial>
+            <origin xyz="0.0506759287127112 0.0432190825594887 0.0105306822517735" rpy="0 0 0"/>
+            <mass value="0.137624906619815"/>
+            <inertia ixx="7.71667487085458E-05" ixy="0" ixz="0"
+                     iyy="0.00022056461456903" iyz="0"
+                     izz="0.000276889743804299"/>
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="file://$(find rama_navigation)/meshes/L1bracket_link.STL"/>
+            </geometry>
+            <material name="white"/>
+        </visual>
+    </link>
+
+    <!-- Sensor Unitree L1 (4D LiDAR) -->
+    <joint name="4DLidar" type="fixed">
+        <origin xyz="0.0382447655609349 0.0830661885971467 -0.0115700000000001"
+                rpy="-3.14159265358979 0 0.392699081698704"/>
+        <parent link="L1bracket_link"/>
+        <child link="4DLidar_link"/>
+    </joint>
+
+    <link name="4DLidar_link">
+        <inertial>
+            <origin xyz="0.0077664979864297 0.0146590703292053 0.0256189131039788" rpy="0 0 0"/>
+            <mass value="0.115203663315012"/>
+            <inertia ixx="3.62764397344128E-05" ixy="0" ixz="0"
+                     iyy="5.06034471845149E-05" iyz="0"
+                     izz="6.97501034765423E-05"/>
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="file://$(find rama_navigation)/meshes/4DLidar_link.STL" scale="0.001 0.001 0.001"/>
+            </geometry>
+            <material name="dark_grey"/>
+        </visual>
+    </link>
+
+    <!-- Frame Standar Unitree L1 SDK: unilidar_lidar (Menghadap +X Robot) -->
+    <joint name="unilidar_optical_joint" type="fixed">
+        <parent link="4DLidar_link"/>
+        <child link="unilidar_lidar"/>
+        <origin xyz="0 0 0.025" rpy="0 0 -1.5707963267949"/>
+    </joint>
+    <link name="unilidar_lidar"/>
+
+    <!-- Simulasi GPU LiDAR Hemisphere Unitree L1 (360° Horizontal x 90° Vertikal) -->
+    <gazebo reference="unilidar_lidar">
+        <sensor name="unitree_l1" type="gpu_lidar">
+            <pose>0 0 0 0 0 0</pose>
+            <visualize>false</visualize>
+            <update_rate>11</update_rate>
+            <topic>/unilidar/scan</topic>
+            <gz_frame_id>unilidar_lidar</gz_frame_id>
+            <lidar>
+                <scan>
+                    <horizontal>
+                        <samples>180</samples>
+                        <resolution>1</resolution>
+                        <min_angle>-3.14159</min_angle>
+                        <max_angle>3.14159</max_angle>
+                    </horizontal>
+                    <vertical>
+                        <samples>16</samples>
+                        <resolution>1</resolution>
+                        <min_angle>0.0</min_angle>
+                        <max_angle>1.5708</max_angle>
+                    </vertical>
+                </scan>
+                <range>
+                    <min>0.05</min>
+                    <max>20.0</max>
+                    <resolution>0.01</resolution>
+                </range>
+            </lidar>
+            <always_on>1</always_on>
+        </sensor>
+    </gazebo>
+
+</robot>

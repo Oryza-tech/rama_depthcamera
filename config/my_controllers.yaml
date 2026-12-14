@@ -1,0 +1,35 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 30
+
+    diff_cont:
+      type: diff_drive_controller/DiffDriveController
+
+    joint_broad:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+diff_cont:
+  ros__parameters:
+    publish_rate: 50.0
+
+    base_frame_id: base_footprint
+
+    left_wheel_names: ['wheel_joint1']
+    right_wheel_names: ['wheel_joint2']
+    wheel_separation: 0.3595
+    wheel_radius: 0.0675
+
+    use_stamped_vel: true
+
+    linear:
+      x:
+        has_velocity_limits: true
+        max_velocity: 0.6
+        has_acceleration_limits: true
+        max_acceleration: 1.0
+    angular:
+      z:
+        has_velocity_limits: true
+        max_velocity: 1.5
+        has_acceleration_limits: true
+        max_acceleration: 2.0

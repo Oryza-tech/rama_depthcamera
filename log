@@ -1,0 +1,506 @@
+azyro@azyro-ASUS-TUF-Gaming-F15-FX506HF-FX506HF:~$ cd ~/ros2_ws
+colcon build --packages-select unitree_lidar_ros2 rama_navigation --symlink-install
+source ~/ros2_ws/install/setup.bash
+ros2 launch rama_navigation ramav3_sim_full.launch.py
+Starting >>> rama_navigation
+Starting >>> unitree_lidar_ros2
+Finished <<< rama_navigation [0.07s]
+Finished <<< unitree_lidar_ros2 [0.09s]
+
+Summary: 2 packages finished [0.22s]
+[INFO] [launch]: All log files can be found below /home/azyro/.ros/log/2026-12-10-17-54-24-048743-azyro-ASUS-TUF-Gaming-F15-FX506HF-FX506HF-9865
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [9869]
+[INFO] [gazebo-2]: process started with pid [9870]
+[INFO] [parameter_bridge-3]: process started with pid [9871]
+[robot_state_publisher-1] [INFO] [1796900064.445055399] [robot_state_publisher]: Robot initialized
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:413:17: QML ToolButton: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:413:17: QML ToolButton: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [Dbg] [gz.cc:166] Subscribing to [/gazebo/starting_world].
+[gazebo-2] [Dbg] [gz.cc:168] Waiting for a world to be set from the GUI...
+[gazebo-2] [Msg] Received world [/home/azyro/ros2_ws/install/rama_navigation/share/rama_navigation/worlds/mapping_room.world] from the GUI.
+[gazebo-2] [Dbg] [gz.cc:172] Unsubscribing from [/gazebo/starting_world].
+[gazebo-2] [Msg] Gazebo Sim Server v8.15.0
+[gazebo-2] [Msg] Loading SDF world file[/home/azyro/ros2_ws/install/rama_navigation/share/rama_navigation/worlds/mapping_room.world].
+[gazebo-2] [Msg] Serving entity system service on [/entity/system/add]
+[gazebo-2] [Dbg] [Physics.cc:1004] Loaded [gz::physics::dartsim::Plugin] from library [/opt/ros/jazzy/opt/gz_physics_vendor/lib/gz-physics-7/engine-plugins/libgz-physics-dartsim-plugin.so]
+[gazebo-2] [Dbg] [SystemManager.cc:80] Loaded system [gz::sim::systems::Physics] for entity [1]
+[gazebo-2] [Msg] Create service on [/world/default/create_multiple] (async)
+[gazebo-2] [Msg] Create service on [/world/default/create_multiple/blocking] (blocking)
+[gazebo-2] [Msg] Remove service on [/world/default/remove] (async)
+[gazebo-2] [Msg] Remove service on [/world/default/remove/blocking] (blocking)
+[gazebo-2] [Msg] Pose service on [/world/default/set_pose] (async)
+[gazebo-2] [Msg] Pose service on [/world/default/set_pose/blocking] (blocking)
+[gazebo-2] [Msg] Pose service on [/world/default/set_pose_vector] (async)
+[gazebo-2] [Msg] Pose service on [/world/default/set_pose_vector/blocking] (blocking)
+[gazebo-2] [Msg] Light configuration service on [/world/default/light_config] (async)
+[gazebo-2] [Msg] Light configuration service on [/world/default/light_config/blocking] (blocking)
+[gazebo-2] [Msg] Physics service on [/world/default/set_physics] (async)
+[gazebo-2] [Msg] Physics service on [/world/default/set_physics/blocking] (blocking)
+[gazebo-2] [Msg] SphericalCoordinates service on [/world/default/set_spherical_coordinates] (async)
+[gazebo-2] [Msg] SphericalCoordinates service on [/world/default/set_spherical_coordinates/blocking] (blocking)
+[gazebo-2] [Msg] Enable collision service on [/world/default/enable_collision] (async)
+[gazebo-2] [Msg] Enable collision service on [/world/default/enable_collision/blocking] (blocking)
+[gazebo-2] [Msg] Disable collision service on [/world/default/disable_collision] (async)
+[gazebo-2] [Msg] Disable collision service on [/world/default/disable_collision/blocking] (blocking)
+[gazebo-2] [Msg] Material service on [/world/default/visual_config] (async)
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:413:17: QML ToolButton: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [Msg] Material service on [/world/default/visual_config/blocking] (blocking)[Msg] Gazebo Sim GUI    v8.15.0
+[gazebo-2] [Dbg] [Gui.cc:276] Waiting for subscribers to [/gazebo/starting_world]...
+[gazebo-2] [Dbg] [Application.cc:96] Initializing application.
+[gazebo-2] [Dbg] [Application.cc:170] Qt using OpenGL graphics interface
+[gazebo-2] [GUI] [Dbg] [Application.cc:657] Create main window
+[gazebo-2] [GUI] [Dbg] [PathManager.cc:68] Requesting resource paths through [/gazebo/resource_paths/get]
+[gazebo-2] [GUI] [Dbg] [Gui.cc:356] GUI requesting list of world names. The server may be busy downloading resources. Please be patient.
+[gazebo-2] [GUI] [Dbg] [PathManager.cc:57] Received resource paths.
+[gazebo-2] [GUI] [Dbg] [Gui.cc:414] Requesting GUI from [/world/default/gui/info]...
+[gazebo-2] [GUI] [Dbg] [GuiRunner.cc:149] Requesting initial state from [/world/default/state]...
+[gazebo-2] [GUI] [Msg] Loading config [/home/azyro/.gz/sim/8/gui.config]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [MinimalScene]
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:802] Creating gz-rendering interface for OpenGL
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:802] Creating gz-rendering interface for OpenGL
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:986] Creating render thread interface for OpenGL
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:802] Creating gz-rendering interface for OpenGL
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:986] Creating render thread interface for OpenGL
+[gazebo-2] [GUI] [Msg] Added plugin [3D View] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [MinimalScene] from path [/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMinimalScene.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [EntityContextMenuPlugin]
+[gazebo-2] [GUI] [Msg] Currently tracking topic on [/gui/currently_tracked]
+[gazebo-2] [GUI] [Msg] Added plugin [Entity Context Menu] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [EntityContextMenuPlugin] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityContextMenuPlugin.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [GzSceneManager]
+[gazebo-2] [GUI] [Msg] Added plugin [Scene Manager] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [GzSceneManager] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libGzSceneManager.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [InteractiveViewControl]
+[gazebo-2] [GUI] [Msg] Camera view controller topic advertised on [/gui/camera/view_control]
+[gazebo-2] [GUI] [Msg] Camera reference visual topic advertised on [/gui/camera/view_control/reference_visual]
+[gazebo-2] [GUI] [Msg] Camera view control sensitivity advertised on [/gui/camera/view_control/sensitivity]
+[gazebo-2] [GUI] [Msg] Added plugin [Interactive view control] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [InteractiveViewControl] from path [/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libInteractiveViewControl.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [CameraTracking]
+[gazebo-2] [GUI] [Msg] Added plugin [Camera tracking] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [CameraTracking] from path [/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libCameraTracking.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [MarkerManager]
+[gazebo-2] [GUI] [Msg] Listening to stats on [/world/default/stats]
+[gazebo-2] [GUI] [Msg] Added plugin [Marker Manager] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [MarkerManager] from path [/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMarkerManager.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [SelectEntities]
+[gazebo-2] [GUI] [Msg] Added plugin [Select entities] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [SelectEntities] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSelectEntities.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [Spawn]
+[gazebo-2] [GUI] [Msg] Added plugin [Spawn] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [Spawn] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSpawn.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [VisualizationCapabilities]
+[gazebo-2] [GUI] [Msg] View as transparent service on [/gui/view/transparent]
+[gazebo-2] [GUI] [Msg] View as wireframes service on [/gui/view/wireframes]
+[gazebo-2] [GUI] [Msg] View center of mass service on [/gui/view/com]
+[gazebo-2] [GUI] [Msg] View inertia service on [/gui/view/inertia]
+[gazebo-2] [GUI] [Msg] View collisions service on [/gui/view/collisions]
+[gazebo-2] [GUI] [Msg] View joints service on [/gui/view/joints]
+[gazebo-2] [GUI] [Msg] View frames service on [/gui/view/frames]
+[gazebo-2] [GUI] [Msg] Added plugin [Visualization capabilities] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [VisualizationCapabilities] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libVisualizationCapabilities.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [WorldControl]
+[gazebo-2] [GUI] [Msg] Using world control service [/world/default/control]
+[gazebo-2] [GUI] [Msg] Listening to stats on [/world/default/stats]
+[gazebo-2] [GUI] [Dbg] [WorldControl.cc:237] Using an event to share WorldControl msgs with the server
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:413:17: QML ToolButton: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[parameter_bridge-3] [INFO] [1796900065.462745849] [gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.463434143] [gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan_raw (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.465385765] [gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/camera/color/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.465900400] [gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/camera/aligned_depth_to_color/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.466137330] [gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera/color/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.466527933] [gz_bridge]: Creating GZ->ROS Bridge: [/camera/points (gz.msgs.PointCloudPacked) -> /camera/camera/depth/color/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.466926706] [gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.467599731] [gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.468732847] [gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796900065.469763573] [gz_bridge]: Creating GZ->ROS Bridge: [/unilidar/scan/points (gz.msgs.PointCloudPacked) -> /unilidar/cloud (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file::/ComponentInspector/ComponentInspector.qml:251:3: QML Dialog: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:413:17: QML ToolButton: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file:///usr/lib/x86_64-linux-gnu/qt5/qml/QtQuick/Dialogs/DefaultFileDialog.qml:309:21: QML Button: Binding loop detected for property "implicitHeight"
+[gazebo-2] [GUI] [Msg] Added plugin [World control] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [WorldControl] from path [/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldControl.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [WorldStats]
+[gazebo-2] [GUI] [Msg] Listening to stats on [/world/default/stats]
+[gazebo-2] [GUI] [Msg] Added plugin [World stats] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [WorldStats] from path [/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldStats.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [Shapes]
+[gazebo-2] [GUI] [Msg] Added plugin [Shapes] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [Shapes] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libShapes.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [Lights]
+[gazebo-2] [GUI] [Msg] Added plugin [Lights] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [Lights] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libLights.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [TransformControl]
+[gazebo-2] [GUI] [Msg] Added plugin [Transform control] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [TransformControl] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libTransformControl.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [Screenshot]
+[gazebo-2] [GUI] [Msg] Screenshot service on [/gui/screenshot]
+[gazebo-2] [GUI] [Msg] Added plugin [Screenshot] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [Screenshot] from path [/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libScreenshot.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [CopyPaste]
+[gazebo-2] [GUI] [Msg] Added plugin [Copy/Paste] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [CopyPaste] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libCopyPaste.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [ComponentInspector]
+[gazebo-2] [GUI] [Msg] Added plugin [Component inspector] to main window
+[gazebo-2] [GUI] [Msg] Loaded plugin [ComponentInspector] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libComponentInspector.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:528] Loading plugin [EntityTree]
+[gazebo-2] [GUI] [Msg] Currently tracking topic on [/gui/currently_tracked]
+[gazebo-2] [GUI] [Msg] Added plugin [Entity tree] to main window
+[gazebo-2] [GUI] [Wrn] [Application.cc:908] [QT] file::/WorldStats/WorldStats.qml:53:3: QML RowLayout: Binding loop detected for property "x"
+[INFO] [create-4]: process started with pid [9961]
+[create-4] [INFO] [1796900066.451447467] [ros_gz_sim]: Requesting list of world names.
+[gazebo-2] [GUI] [Msg]m
+[gazebo-2] [Msg] Material service on [/world/default/wheel_slip] (async)
+[gazebo-2] [Msg] Material service on [/world/default/wheel_slip/blocking] (blocking)
+[gazebo-2] [Dbg] [SystemManager.cc:80] Loaded system [gz::sim::systems::UserCommands] for entity [1]
+[gazebo-2] [Dbg] [SystemManager.cc:80] Loaded system [gz::sim::systems::SceneBroadcaster] for entity [1]
+[gazebo-2] [Dbg] [Sensors.cc:697] Configuring Sensors system
+[gazebo-2] [Dbg] [Sensors.cc:557] SensorsPrivate::Run
+[gazebo-2] [Dbg] [SystemManager.cc:80] Loaded system [gz::sim::systems::Sensors] for entity [1]
+[gazebo-2] [Dbg] [Sensors.cc:532] SensorsPrivate::RenderThread started
+[gazebo-2] [Dbg] [Sensors.cc:337] Waiting for init
+[gazebo-2] [Msg] Loaded level [default]
+[gazebo-2] [Msg] Serving world controls on [/world/default/control], [/world/default/control/state] and [/world/default/playback/control]
+[gazebo-2] [Msg] Serving GUI information on [/world/default/gui/info]
+[gazebo-2] [Msg] World [default] initialized with [1ms] physics profile.
+[gazebo-2] [Msg] Serving world SDF generation service on [/world/default/generate_world_sdf]
+[gazebo-2] [Msg] Serving world names on [/gazebo/worlds]
+[gazebo-2] [Msg] Resource path add service on [/gazebo/resource_paths/add].
+[gazebo-2] [Msg] Resource path get service on [/gazebo/resource_paths/get].
+[gazebo-2] [Msg] Resource path resolve service on [/gazebo/resource_paths/resolve].
+[gazebo-2] [Msg] Resource paths published on [/gazebo/resource_paths].
+[gazebo-2] [Msg] Server control service on [/server_control].
+[gazebo-2] [Msg] Found no publishers on /stats, adding root stats topic
+[gazebo-2] [Msg] Found no publishers on /clock, adding root clock topic
+[gazebo-2] [Dbg] [SimulationRunner.cc:627] Creating PostUpdate worker threads: 3
+[gazebo-2] [Dbg] [SimulationRunner.cc:638] Creating postupdate worker thread (0)
+[gazebo-2] [Dbg] [SimulationRunner.cc:638] Creating postupdate worker thread (1)
+[gazebo-2] [Msg] Serving scene information on [/world/default/scene/info]
+[gazebo-2] [Msg] Serving graph information on [/world/default/scene/graph]
+[gazebo-2] [Msg] Serving full state on [/world/default/state]
+[gazebo-2] [Msg] Serving full state (async) on [/world/default/state_async]
+[gazebo-2] [Msg] Publishing scene information on [/world/default/scene/info]
+[gazebo-2] [Msg] Publishing entity deletions on [/world/default/scene/deletion]
+[gazebo-2] [Msg] Publishing state changes on [/world/default/state]
+[create-4] [INFO] [1796900066.653327063] [ros_gz_sim]: Waiting messages on topic [/robot_description].
+[create-4] [INFO] [1796900066.664629232] [ros_gz_sim]: Entity creation successful.
+[gazebo-2] [Msg] Publishing pose messages on [/world/default/pose/info]
+[gazebo-2] [Msg] Publishing dynamic pose messages on [/world/default/dynamic_pose/info]
+[gazebo-2] [Dbg] [EntityComponentManager.cc:1710] Updated state thread iterators: 12 threads processing around 3 entities each.
+[gazebo-2] Warning [Utils.cc:132] [/sdf/model[@name="RAMAV3"]/link[@name="base_footprint"]/sensor[@name="unitree_l1"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] Warning [Utils.cc:132] [/sdf/model[@name="RAMAV3"]/link[@name="base_footprint"]/sensor[@name="realsense_d435"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] Warning [Utils.cc:132] [/sdf/model[@name="RAMAV3"]/link[@name="base_footprint"]/sensor[@name="laser"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [create-4]: process has finished cleanly [pid 9961]
+[INFO] [spawner-5]: process started with pid [9999]
+[spawner-5] [INFO] [1796900067.104282135] [spawner_joint_broad]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-2] libEGL warning: pci id for fd 86: 10de:25ad, driver (null)
+[gazebo-2] 
+[gazebo-2] libEGL warning: pci id for fd 58: 10de:25ad, driver (null)
+[gazebo-2] 
+[gazebo-2] pci id for fd 87: 10de:25ad, driver (null)
+[gazebo-2] pci id for fd 59: 10de:25ad, driver (null)
+[gazebo-2] pci id for fd 88: 10de:25ad, driver (null)
+[gazebo-2] libEGL warning: egl: failed to create dri2 screen
+[gazebo-2] pci id for fd 60: 10de:25ad, driver (null)
+[gazebo-2] libEGL warning: egl: failed to create dri2 screen
+[gazebo-2] libEGL warning: pci id for fd 86: 10de:25ad, driver (null)
+[gazebo-2] 
+[gazebo-2] libEGL warning: pci id for fd 58: 10de:25ad, driver (null)
+[gazebo-2] 
+[gazebo-2] pci id for fd 87: 10de:25ad, driver (null)
+[gazebo-2] pci id for fd 59: 10de:25ad, driver (null)
+[gazebo-2] pci id for fd 88: 10de:25ad, driver (null)
+[gazebo-2] libEGL warning: egl: failed to create dri2 screen
+[gazebo-2] pci id for fd 60: 10de:25ad, driver (null)
+[gazebo-2] libEGL warning: egl: failed to create dri2 screen
+[gazebo-2] libEGL warning: pci id for fd 86: 10de:25ad, driver (null)
+[gazebo-2] 
+[gazebo-2] libEGL warning: pci id for fd 58: 10de:25ad, driver (null)
+[gazebo-2] 
+[WARNING] [launch_ros.actions.node]: Parameter file path is not a file: /home/azyro/ros2_ws/install/rama_navigation/share/rama_navigation/config/mapper_params_online_async.yaml
+[INFO] [sim_topic_relay.py-6]: process started with pid [10116]
+[INFO] [scan_body_filter.py-7]: process started with pid [10117]
+[INFO] [async_slam_toolbox_node-8]: process started with pid [10118]
+[INFO] [controller_server-9]: process started with pid [10119]
+[INFO] [smoother_server-10]: process started with pid [10120]
+[INFO] [planner_server-11]: process started with pid [10121]
+[INFO] [route_server-12]: process started with pid [10122]
+[INFO] [behavior_server-13]: process started with pid [10123]
+[INFO] [bt_navigator-14]: process started with pid [10124]
+[INFO] [waypoint_follower-15]: process started with pid [10125]
+[INFO] [velocity_smoother-16]: process started with pid [10126]
+[INFO] [collision_monitor-17]: process started with pid [10127]
+[INFO] [opennav_docking-18]: process started with pid [10128]
+[INFO] [lifecycle_manager-19]: process started with pid [10129]
+[INFO] [human_detector_node.py-20]: process started with pid [10130]
+[velocity_smoother-16] [INFO] [1796900071.208593490] [velocity_smoother]: 
+[velocity_smoother-16] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-16] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-15] [INFO] [1796900071.230698580] [waypoint_follower]: 
+[waypoint_follower-15] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-15] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-15] [INFO] [1796900071.231149804] [waypoint_follower]: Creating
+[controller_server-9] [INFO] [1796900071.239959443] [controller_server]: 
+[controller_server-9] 	controller_server lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1796900071.242806359] [controller_server]: Creating controller server
+[route_server-12] [INFO] [1796900071.246705840] [route_server]: 
+[route_server-12] 	route_server lifecycle node launched. 
+[route_server-12] 	Waiting on external lifecycle transitions to activate
+[route_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1796900071.250220744] [local_costmap.local_costmap]: 
+[controller_server-9] 	local_costmap lifecycle node launched. 
+[controller_server-9] 	Waiting on external lifecycle transitions to activate
+[controller_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-9] [INFO] [1796900071.250669211] [local_costmap.local_costmap]: Creating Costmap
+[behavior_server-13] [INFO] [1796900071.261337902] [behavior_server]: 
+[behavior_server-13] 	behavior_server lifecycle node launched. 
+[behavior_server-13] 	Waiting on external lifecycle transitions to activate
+[behavior_server-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-17] [INFO] [1796900071.267964163] [collision_monitor]: 
+[collision_monitor-17] 	collision_monitor lifecycle node launched. 
+[collision_monitor-17] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-10] [INFO] [1796900071.280966124] [smoother_server]: 
+[smoother_server-10] 	smoother_server lifecycle node launched. 
+[smoother_server-10] 	Waiting on external lifecycle transitions to activate
+[smoother_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-11] [INFO] [1796900071.281827551] [planner_server]: 
+[planner_server-11] 	planner_server lifecycle node launched. 
+[planner_server-11] 	Waiting on external lifecycle transitions to activate
+[planner_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-10] [INFO] [1796900071.282227736] [smoother_server]: Creating smoother server
+[planner_server-11] [INFO] [1796900071.283941806] [planner_server]: Creating
+[lifecycle_manager-19] [INFO] [1796900071.292353567] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-19] [INFO] [1796900071.297735634] [lifecycle_manager_navigation]: Creating and initializing lifecycle service clients
+[bt_navigator-14] [INFO] [1796900071.298014193] [bt_navigator]: 
+[bt_navigator-14] 	bt_navigator lifecycle node launched. 
+[bt_navigator-14] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-14] [INFO] [1796900071.301236848] [bt_navigator]: Creating
+[opennav_docking-18] [INFO] [1796900071.302077307] [docking_server]: 
+[opennav_docking-18] 	docking_server lifecycle node launched. 
+[opennav_docking-18] 	Waiting on external lifecycle transitions to activate
+[opennav_docking-18] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-18] [INFO] [1796900071.302199764] [docking_server]: Creating docking_server
+[planner_server-11] [INFO] [1796900071.304909632] [global_costmap.global_costmap]: 
+[planner_server-11] 	global_costmap lifecycle node launched. 
+[planner_server-11] 	Waiting on external lifecycle transitions to activate
+[planner_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-11] [INFO] [1796900071.305506318] [global_costmap.global_costmap]: Creating Costmap
+[async_slam_toolbox_node-8] [INFO] [1796900071.520531822] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-8] [INFO] [1796900071.531679543] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[lifecycle_manager-19] [INFO] [1796900071.609443305] [lifecycle_manager_navigation]: Starting managed nodes bringup...
+[lifecycle_manager-19] [INFO] [1796900071.611559665] [lifecycle_manager_navigation]: Configuring controller_server
+[controller_server-9] [INFO] [1796900071.612809486] [controller_server]: Configuring controller interface
+[controller_server-9] [INFO] [1796900071.612845276] [controller_server]: getting progress checker plugins..
+[controller_server-9] [INFO] [1796900071.613018758] [controller_server]: getting goal checker plugins..
+[controller_server-9] [INFO] [1796900071.613091499] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-9] [INFO] [1796900071.613147226] [local_costmap.local_costmap]: Configuring
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[controller_server-9] [INFO] [1796900071.636461694] [local_costmap.local_costmap]: Using plugin "static_layer"
+[async_slam_toolbox_node-8] [INFO] [1796900071.637521828] [slam_toolbox]: Activating
+[controller_server-9] [INFO] [1796900071.641073370] [local_costmap.local_costmap]: Subscribing to the map topic (/map) with transient local durability
+[controller_server-9] [INFO] [1796900071.643908985] [local_costmap.local_costmap]: Initialized plugin "static_layer"
+[controller_server-9] [INFO] [1796900071.643953419] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-9] [INFO] [1796900071.644596239] [local_costmap.local_costmap]: Subscribed to Topics: 
+[controller_server-9] [INFO] [1796900071.644670727] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-9] [INFO] [1796900071.644683466] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-9] [INFO] [1796900071.645222903] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-9] [INFO] [1796900071.678951360] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-9] [INFO] [1796900071.679275977] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-9] [INFO] [1796900071.679641196] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-9] [INFO] [1796900071.679837717] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-9] [INFO] [1796900071.681874414] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-9] [INFO] [1796900071.682593742] [controller_server]: Setting transform_tolerance to 0.100000
+[controller_server-9] [ERROR] [1796900071.697235836] [controller_server]: Couldn't load critics! Caught exception: No critics defined for FollowPath
+[controller_server-9] [ERROR] [1796900071.702082326] [controller_server]: Caught exception in callback for transition 10
+[controller_server-9] [ERROR] [1796900071.702150203] [controller_server]: Original error: Couldn't load critics! Caught exception: No critics defined for FollowPath
+[controller_server-9] [WARN] [1796900071.702178585] [controller_server]: Callback returned ERROR during the transition: configure
+[controller_server-9] [FATAL] [1796900071.702190312] [controller_server]: Lifecycle node controller_server does not have error state implemented
+[lifecycle_manager-19] [ERROR] [1796900071.703551388] [lifecycle_manager_navigation]: Failed to change state for node: controller_server
+[lifecycle_manager-19] [ERROR] [1796900071.703905190] [lifecycle_manager_navigation]: Failed to bring up all requested nodes. Aborting bringup.
+[scan_body_filter.py-7] [INFO] [1796900071.890293194] [scan_body_filter]: ScanBodyFilter aktif: menyaring bodi +/-0.3m x +/-0.265m pada frame base_footprint
+[human_detector_node.py-20] Traceback (most recent call last):
+[human_detector_node.py-20]   File "/home/azyro/ros2_ws/install/rama_navigation/lib/rama_navigation/human_detector_node.py", line 17, in <module>
+[human_detector_node.py-20]     import onnxruntime as ort
+[human_detector_node.py-20] ModuleNotFoundError: No module named 'onnxruntime'
+[ERROR] [human_detector_node.py-20]: process has died [pid 10130, exit code 1, cmd '/home/azyro/ros2_ws/install/rama_navigation/lib/rama_navigation/human_detector_node.py --ros-args -r __node:=human_detector_node --params-file /tmp/launch_params_tyk2et_k'].
+[async_slam_toolbox_node-8] [WARN] [1796900074.929046573] [slam_toolbox]: maximum laser range setting (25.0 m) exceeds the capabilities of the used Lidar (12.0 m)
+[async_slam_toolbox_node-8] Registering sensor: [Custom Described Lidar]
+[spawner-5] [WARN] [1796900077.110655920] [spawner_joint_broad]: Could not contact service /controller_manager/list_controllers
+[spawner-5] [INFO] [1796900077.111040813] [spawner_joint_broad]: waiting for service /controller_manager/list_controllers to become available...
+[controller_server-9] [ERROR] [1796900081.658613401] [local_costmap.local_costmap]: Received map message is malformed. Rejecting.
+[spawner-5] [WARN] [1796900087.118492272] [spawner_joint_broad]: Could not contact service /controller_manager/list_controllers
+[spawner-5] [INFO] [1796900087.119013298] [spawner_joint_broad]: waiting for service /controller_manager/list_controllers to become available...
+[controller_server-9] [ERROR] [1796900091.658552870] [local_costmap.local_costmap]: Received map message is malformed. Rejecting.
+^C[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[behavior_server-13] [INFO] [1796900093.703974692] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-13] [INFO] [1796900093.704067874] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-13] [INFO] [1796900093.704107011] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[ERROR] [sim_topic_relay.py-6]: process has died [pid 10116, exit code -2, cmd '/home/azyro/ros2_ws/install/rama_navigation/lib/rama_navigation/sim_topic_relay.py --ros-args -r __node:=sim_topic_relay --params-file /tmp/launch_params_b5mswerk'].
+[INFO] [route_server-12]: process has finished cleanly [pid 10122]
+[INFO] [waypoint_follower-15]: process has finished cleanly [pid 10125]
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 9869]
+[INFO] [behavior_server-13]: process has finished cleanly [pid 10123]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 9871]
+[INFO] [smoother_server-10]: process has finished cleanly [pid 10120]
+[INFO] [velocity_smoother-16]: process has finished cleanly [pid 10126]
+[INFO] [bt_navigator-14]: process has finished cleanly [pid 10124]
+[INFO] [opennav_docking-18]: process has finished cleanly [pid 10128]
+[INFO] [collision_monitor-17]: process has finished cleanly [pid 10127]
+[INFO] [planner_server-11]: process has finished cleanly [pid 10121]
+[INFO] [lifecycle_manager-19]: process has finished cleanly [pid 10129]
+[INFO] [async_slam_toolbox_node-8]: process has finished cleanly [pid 10118]
+[INFO] [controller_server-9]: process has finished cleanly [pid 10119]
+[INFO] [scan_body_filter.py-7]: process has finished cleanly [pid 10117]
+[INFO] [spawner-5]: process has finished cleanly [pid 9999]
+[lifecycle_manager-19] [INFO] [1796900093.703977509] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-19] [INFO] [1796900093.704066554] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[velocity_smoother-16] [INFO] [1796900093.703969274] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-16] [INFO] [1796900093.704067869] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-16] [INFO] [1796900093.704106307] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[bt_navigator-14] [INFO] [1796900093.703972814] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-14] [INFO] [1796900093.704067512] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-14] [INFO] [1796900093.704111464] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[waypoint_follower-15] [INFO] [1796900093.703999658] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-15] [INFO] [1796900093.704067617] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-15] [INFO] [1796900093.704126773] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[collision_monitor-17] [INFO] [1796900093.704125211] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-17] [INFO] [1796900093.704193606] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[collision_monitor-17] [INFO] [1796900093.704221048] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[collision_monitor-17] [INFO] [1796900093.709665559] [collision_monitor]: Destroying
+[sim_topic_relay.py-6] Traceback (most recent call last):
+[sim_topic_relay.py-6]   File "/home/azyro/ros2_ws/install/rama_navigation/lib/rama_navigation/sim_topic_relay.py", line 13, in <module>
+[sim_topic_relay.py-6]     rclpy.spin(n)
+[sim_topic_relay.py-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[sim_topic_relay.py-6]     executor.spin_once()
+[sim_topic_relay.py-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[sim_topic_relay.py-6]     self._spin_once_impl(timeout_sec)
+[sim_topic_relay.py-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[sim_topic_relay.py-6]     handler, entity, node = self.wait_for_ready_callbacks(
+[sim_topic_relay.py-6]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[sim_topic_relay.py-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[sim_topic_relay.py-6]     return next(self._cb_iter)
+[sim_topic_relay.py-6]            ^^^^^^^^^^^^^^^^^^^
+[sim_topic_relay.py-6]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 732, in _wait_for_ready_callbacks
+[sim_topic_relay.py-6]     context_stack.enter_context(srv.handle)
+[sim_topic_relay.py-6]   File "/usr/lib/python3.12/contextlib.py", line 526, in enter_context
+[sim_topic_relay.py-6]     result = _enter(cm)
+[sim_topic_relay.py-6]              ^^^^^^^^^^
+[sim_topic_relay.py-6] KeyboardInterrupt
+[robot_state_publisher-1] [INFO] [1796900093.704203122] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-18] [INFO] [1796900093.704727370] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-18] [INFO] [1796900093.704798246] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[opennav_docking-18] [INFO] [1796900093.704833592] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[opennav_docking-18] [INFO] [1796900093.715602200] [docking_server]: Destroying
+[async_slam_toolbox_node-8] [INFO] [1796900093.704847468] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-15] [INFO] [1796900093.705084741] [waypoint_follower]: Destroying
+[spawner-5] [INFO] [1796900093.705850865] [spawner_joint_broad]: KeyboardInterrupt received! Exiting....
+[behavior_server-13] [INFO] [1796900093.705858690] [behavior_server]: Destroying
+[planner_server-11] [INFO] [1796900093.706884549] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-11] [INFO] [1796900093.707000934] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-11] [INFO] [1796900093.707056620] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-11] [INFO] [1796900093.721380894] [global_costmap.global_costmap]: Destroying
+[planner_server-11] [INFO] [1796900093.759903180] [planner_server]: Destroying
+[route_server-12] [INFO] [1796900093.707031190] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[route_server-12] [INFO] [1796900093.707114156] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[route_server-12] [INFO] [1796900093.707144715] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[route_server-12] [INFO] [1796900093.708747478] [route_server]: Destroying
+[smoother_server-10] [INFO] [1796900093.707237755] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-10] [INFO] [1796900093.707309894] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[smoother_server-10] [INFO] [1796900093.707346687] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[smoother_server-10] [INFO] [1796900093.709090031] [smoother_server]: Destroying
+[controller_server-9] [INFO] [1796900093.707466381] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-9] [INFO] [1796900093.707530563] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-9] [INFO] [1796900093.707564986] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-9] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[controller_server-9]          at line 127 in ./src/class_loader.cpp
+[controller_server-9] [INFO] [1796900093.754488163] [local_costmap.local_costmap]: Destroying
+[controller_server-9] [ERROR] [1796900093.754527765] [local_costmap.local_costmap]: Unable to start transition 2 from current state cleaningup: Could not publish transition: publisher's context is invalid, at ./src/rcl/publisher.c:423, at ./src/rcl_lifecycle.c:368
+[controller_server-9] [INFO] [1796900093.766082301] [controller_server]: Destroying
+[parameter_bridge-3] [INFO] [1796900093.707603794] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-14] [INFO] [1796900093.708892696] [bt_navigator]: Destroying
+[async_slam_toolbox_node-8] Unregistering sensor: Custom Described Lidar
+[velocity_smoother-16] [INFO] [1796900093.709410875] [velocity_smoother]: Destroying
+[lifecycle_manager-19] [INFO] [1796900093.760578607] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[gazebo-2]  Loaded plugin [EntityTree] from path [/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityTree.so]
+[gazebo-2] [GUI] [Dbg] [Application.cc:398] Loading window config
+[gazebo-2] [GUI] [Msg] Using server control service [/server_control]
+[gazebo-2] [GUI] [Dbg] [Application.cc:671] Applying config
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:802] Creating gz-rendering interface for OpenGL
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:986] Creating render thread interface for OpenGL
+[gazebo-2] [GUI] [Msg] Loading plugin [gz-rendering-ogre2]
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:749] Create scene [scene]
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:1037] Creating texture node render interface for OpenGL
+[gazebo-2] [GUI] [Dbg] [TransformControl.cc:453] TransformControl plugin is using camera [scene::Camera(65527)]
+[gazebo-2] [GUI] [Dbg] [Spawn.cc:308] Spawn plugin is using camera [scene::Camera(65527)]
+[gazebo-2] [GUI] [Dbg] [SelectEntities.cc:452] SelectEntities plugin is using camera [scene::Camera(65527)]
+[gazebo-2] [GUI] [Dbg] [MarkerManager.cc:169] Advertise /marker/list service.
+[gazebo-2] [GUI] [Dbg] [MarkerManager.cc:179] Advertise /marker/list.
+[gazebo-2] [GUI] [Dbg] [MarkerManager.cc:189] Advertise /marker_array.
+[gazebo-2] [GUI] [Dbg] [CameraTracking.cc:205] CameraTrackingPrivate plugin is moving camera [scene::Camera(65527)]
+[gazebo-2] [GUI] [Msg] Move to service on [/gui/move_to]
+[gazebo-2] [GUI] [Msg] Follow service on [/gui/follow] (deprecated)
+[gazebo-2] [GUI] [Msg] Tracking topic on [/gui/track]
+[gazebo-2] [GUI] [Msg] Tracking status topic on [/gui/currently_tracked]
+[gazebo-2] [GUI] [Msg] Move to pose service on [/gui/move_to/pose]
+[gazebo-2] [GUI] [Msg] Camera pose topic advertised on [/gui/camera/pose]
+[gazebo-2] [GUI] [Msg] Follow offset service on [/gui/follow/offset] (deprecated)
+[gazebo-2] [GUI] [Dbg] [InteractiveViewControl.cc:176] InteractiveViewControl plugin is moving camera [scene::Camera(65527)]
+[gazebo-2] [GUI] [Dbg] [EntityContextMenuPlugin.cc:79] Entity context menu plugin is using camera [scene::Camera(65527)]
+[gazebo-2] [GUI] [Dbg] [SignalHandler.cc:142] Received signal[2].
+[gazebo-2] [GUI] [Dbg] [Gui.cc:536] Shutting down gz-sim-gui
+[gazebo-2] [GUI] [Dbg] [Application.cc:237] Terminating application.
+[gazebo-2] [GUI] [Dbg] [MinimalScene.cc:841] Destroy scene [scene]
+[gazebo-2] [Msg] DiffDrive subscribing to twist messages on [/cmd_vel]
+[gazebo-2] [Dbg] [SystemManager.cc:80] Loaded system [gz::sim::systems::DiffDrive] for entity [34]
+[gazebo-2] [Dbg] [SystemManager.cc:80] Loaded system [gz::sim::systems::JointStatePublisher] for entity [34]
+[gazebo-2] [Dbg] [UserCommands.cc:1093] Created entity [34] named [RAMAV3]
+[gazebo-2] [Dbg] [Sensors.cc:953] Initialization needed
+[gazebo-2] [Dbg] [Sensors.cc:349] Initializing render context
+[gazebo-2] [Msg] Loading plugin [gz-rendering-ogre2]
+[gazebo-2] [Dbg] [SimulationRunner.cc:654] Exiting postupdate worker thread (1)
+[gazebo-2] [Dbg] [SimulationRunner.cc:654] Exiting postupdate worker thread (0)
+[gazebo-2] [Dbg] [SimulationRunner.cc:627] Creating PostUpdate worker threads: 5
+[gazebo-2] [Dbg] [SimulationRunner.cc:638] Creating postupdate worker thread (0)
+[gazebo-2] [Dbg] [SimulationRunner.cc:638] Creating postupdate worker thread (1)
+[gazebo-2] [Dbg] [SimulationRunner.cc:638] Creating postupdate worker thread (2)
+[gazebo-2] [Dbg] [SimulationRunner.cc:638] Creating postupdate worker thread (3)
+[gazebo-2] [Dbg] [RenderUtil.cc:2646] Create scene [scene]
+[gazebo-2] [Dbg] [Sensors.cc:391] Rendering Thread initialized
+[gazebo-2] [Dbg] [Sensors.cc:953] Initialization needed
+[gazebo-2] [Dbg] [RgbdCameraSensor.cc:210] RGB images for [RAMAV3::base_footprint::realsense_d435] advertised on [/camera/image]
+[gazebo-2] [Dbg] [RgbdCameraSensor.cc:224] Depth images for [RAMAV3::base_footprint::realsense_d435] advertised on [/camera/depth_image]
+[gazebo-2] [Dbg] [RgbdCameraSensor.cc:238] Points for [RAMAV3::base_footprint::realsense_d435] advertised on [/camera/points]
+[gazebo-2] [Dbg] [CameraSensor.cc:721] Camera info for [RAMAV3::base_footprint::realsense_d435] advertised on [/camera/camera_info]
+[gazebo-2] [Dbg] [Lidar.cc:139] Laser scans for [RAMAV3::base_footprint::unitree_l1] advertised on [/unilidar/scan]
+[gazebo-2] [Dbg] [GpuLidarSensor.cc:164] Lidar points for [RAMAV3::base_footprint::unitree_l1] advertised on [/unilidar/scan/points]
+[gazebo-2] [Dbg] [Lidar.cc:139] Laser scans for [RAMAV3::base_footprint::laser] advertised on [/scan]
+[gazebo-2] [Dbg] [GpuLidarSensor.cc:164] Lidar points for [RAMAV3::base_footprint::laser] advertised on [/scan/points]
+[gazebo-2] [Dbg] [SignalHandler.cc:142] Received signal[2].
+[gazebo-2] [Dbg] [ServerPrivate.cc:122] Server received signal[2]
+[gazebo-2] [Dbg] [Sensors.cc:565] SensorsPrivate::Stop
+[gazebo-2] [Dbg] [Sensors.cc:551] SensorsPrivate::RenderThread stopped
+[gazebo-2] [Dbg] [gz.cc:434] Shutting down gz-sim-server
+[gazebo-2] [Dbg] [SimulationRunner.cc:654] Exiting postupdate worker thread ([Dbg] [SimulationRunner.cc:654] Exiting postupdate worker thread (2Exiting postupdate worker thread ([Dbg] [SimulationRunner.cc:654] [Dbg] [SimulationRunner.cc:654] Exiting postupdate worker thread (2[Dbg] [SimulationRunner.cc:654] Exiting postupdate worker thread ()Exiting postupdate worker thread (
+[gazebo-2] 0)
+[gazebo-2] 3
+[gazebo-2] 3
+[gazebo-2] ))
+[gazebo-2] [Dbg] [Sensors.cc:565] SensorsPrivate::Stop
+[ERROR] [gazebo-2]: process has died [pid 9870, exit code -2, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -r -v 4 /home/azyro/ros2_ws/install/rama_navigation/share/rama_navigation/worlds/mapping_room.world --force-version 8'].
+[INFO] [launch]: process[gazebo-2] was required: shutting down launched system
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running

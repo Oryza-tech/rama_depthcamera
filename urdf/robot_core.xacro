@@ -1,0 +1,144 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="inertial_macros.xacro"/>
+
+    <material name="white">
+        <color rgba="0.9 0.9 0.9 1"/>
+    </material>
+    <material name="dark_grey">
+        <color rgba="0.2 0.2 0.2 1"/>
+    </material>
+    <material name="black">
+        <color rgba="0.05 0.05 0.05 1"/>
+    </material>
+
+    <!-- Base Footprint (Tepat di Permukaan Lantai) -->
+    <link name="base_footprint"/>
+
+    <!-- Putar +90 deg (1.5708 rad) agar arah depan CAD (-Y) menghadap +X ROS -->
+    <joint name="base_footprint_joint" type="fixed">
+        <parent link="base_footprint"/>
+        <child link="base_link"/>
+        <origin xyz="0 0 0.104" rpy="0 0 1.5707963267949"/>
+    </joint>
+
+    <!-- Chassis Utama RAMAV3 (50cm x 57cm) -->
+    <link name="base_link">
+        <inertial>
+            <origin xyz="0 0 0.08" rpy="0 0 0"/>
+            <mass value="18.0"/>
+            <inertia ixx="0.45" ixy="0.0" ixz="0.0"
+                     iyy="0.55" iyz="0.0"
+                     izz="0.80"/>
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="file://$(find rama_navigation)/meshes/base_link.STL"/>
+            </geometry>
+            <material name="white"/>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0.08" rpy="0 0 0"/>
+            <geometry>
+                <box size="0.50 0.57 0.14"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- Roda Kiri (Sesuai Koordinat SW2URDF Asli) -->
+    <joint name="wheel_joint1" type="continuous">
+        <parent link="base_link"/>
+        <child link="wheel_link1"/>
+        <origin xyz="-0.177627588349374 0 -0.0365"
+                rpy="3.14159265358979 0.106944007340627 -1.5707963267949"/>
+        <axis xyz="0 1 0"/>
+    </joint>
+
+    <link name="wheel_link1">
+        <inertial>
+            <origin xyz="-2.66653538245898E-06 0.0195086998977889 -2.20811558338148E-06" rpy="0 0 0"/>
+            <mass value="0.550652711892419"/>
+            <inertia ixx="0.000975090838060205" ixy="-1.24534699343022E-08" ixz="7.52236692907186E-09"
+                     iyy="0.00179289339558698" iyz="-1.02500949593787E-08"
+                     izz="0.000975088006522437"/>
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="file://$(find rama_navigation)/meshes/wheel_link1.STL"/>
+            </geometry>
+            <material name="dark_grey"/>
+        </visual>
+        <collision>
+            <origin xyz="0 0.018 0" rpy="${pi/2} 0 0"/>
+            <geometry>
+                <cylinder radius="0.0675" length="0.04"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- Roda Kanan (Sesuai Koordinat SW2URDF Asli) -->
+    <joint name="wheel_joint2" type="continuous">
+        <parent link="base_link"/>
+        <child link="wheel_link2"/>
+        <origin xyz="0.181877588349374 0 -0.0365"
+                rpy="3.14159265358979 0.773775814313744 1.5707963267949"/>
+        <axis xyz="0 -1 0"/>
+    </joint>
+
+    <link name="wheel_link2">
+        <inertial>
+            <origin xyz="5.38655699211521E-09 0.0152586998977889 -3.46210288116461E-06" rpy="0 0 0"/>
+            <mass value="0.550652711892419"/>
+            <inertia ixx="0.000975081767935717" ixy="-2.29857409947254E-11" ixz="-3.52990454520388E-11"
+                     iyy="0.00179289339558699" iyz="-1.61292539113666E-08"
+                     izz="0.000975097076646927"/>
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <mesh filename="file://$(find rama_navigation)/meshes/wheel_link2.STL"/>
+            </geometry>
+            <material name="dark_grey"/>
+        </visual>
+        <collision>
+            <origin xyz="0 0.015 0" rpy="${pi/2} 0 0"/>
+            <geometry>
+                <cylinder radius="0.0675" length="0.04"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- 4 Caster Wheel Collision (Disesuaikan dengan Orientasi CAD base_link) -->
+    <xacro:macro name="caster_wheel" params="name x y">
+        <joint name="${name}_joint" type="fixed">
+            <parent link="base_link"/>
+            <child link="${name}"/>
+            <origin xyz="${x} ${y} -0.079" rpy="0 0 0"/>
+        </joint>
+        <link name="${name}">
+            <xacro:inertial_sphere mass="0.2" radius="0.025">
+                <origin xyz="0 0 0" rpy="0 0 0"/>
+            </xacro:inertial_sphere>
+            <visual>
+                <geometry><sphere radius="0.025"/></geometry>
+                <material name="black"/>
+            </visual>
+            <collision>
+                <geometry><sphere radius="0.025"/></geometry>
+            </collision>
+        </link>
+        <gazebo reference="${name}">
+            <mu1 value="0.001"/>
+            <mu2 value="0.001"/>
+        </gazebo>
+    </xacro:macro>
+
+    <xacro:caster_wheel name="caster_fl" x="-0.18" y="-0.21"/>
+    <xacro:caster_wheel name="caster_fr" x="0.18" y="-0.21"/>
+    <xacro:caster_wheel name="caster_rl" x="-0.18" y="0.21"/>
+    <xacro:caster_wheel name="caster_rr" x="0.18" y="0.21"/>
+
+</robot>

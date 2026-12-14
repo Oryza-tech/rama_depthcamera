@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <xacro:include filename="$(find realsense2_description)/urdf/_d435.urdf.xacro" />
+
+    <!-- Bracket Kamera (CAD SW2URDF) -->
+    <joint name="CameraBracket" type="fixed">
+        <origin xyz="-0.00219819924714597 -0.102862075928849 1.14572185569244" rpy="0 0 -1.57079632679489" />
+        <parent link="base_link" />
+        <child link="Camera_link" />
+    </joint>
+
+    <link name="Camera_link">
+        <inertial>
+            <origin xyz="-0.0141386845125649 0.000863141030584574 0.0290048193657373" rpy="0 0 0" />
+            <mass value="0.149338492918234" />
+            <inertia ixx="0.000289646951187919" ixy="5.36179372766381E-07" ixz="1.19717538621727E-08"
+                     iyy="7.39331492404484E-05" iyz="6.57341421497783E-08" izz="0.000236915566265966" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="file://$(find rama_navigation)/meshes/Camera_link.STL" />
+            </geometry>
+            <material name="bracket_dark">
+                <color rgba="0.18 0.18 0.20 1.0"/>
+            </material>
+        </visual>
+    </link>
+
+    <!-- Pasang D435 Resmi ke Bracket (sesuaikan xyz/rpy bila perlu geser halus) -->
+    <xacro:sensor_d435 parent="Camera_link" name="camera" use_nominal_extrinsics="true" use_mesh="true">
+        <origin xyz="0.012 0.0 -0.0125" rpy="0 0 0" />
+    </xacro:sensor_d435>
+
+    <!-- Override material Gazebo pada bracket agar tidak silau -->
+    <gazebo reference="Camera_link">
+        <visual>
+            <material>
+                <ambient>0.18 0.18 0.20 1</ambient>
+                <diffuse>0.22 0.22 0.25 1</diffuse>
+                <specular>0.1 0.1 0.1 1</specular>
+            </material>
+        </visual>
+    </gazebo>
+
+    <!-- Plugin Gazebo Harmonic RGB-D -->
+    <xacro:if value="$(arg sim_mode)">
+        <gazebo reference="camera_link">
+            <sensor name="realsense_d435" type="rgbd_camera">
+                <pose>0 0 0 0 0 0</pose>
+                <topic>/camera</topic>
+                <update_rate>15</update_rate>
+                <always_on>true</always_on>
+                <visualize>false</visualize>
+                <gz_frame_id>camera_depth_optical_frame</gz_frame_id>
+                <camera>
+                    <horizontal_fov>1.5184</horizontal_fov>
+                    <image>
+                        <width>640</width>
+                        <height>480</height>
+                        <format>R8G8B8</format>
+                    </image>
+                    <clip>
+                        <near>0.2</near>
+                        <far>6.0</far>
+                    </clip>
+                </camera>
+            </sensor>
+        </gazebo>
+    </xacro:if>
+
+</robot>
